@@ -1,6 +1,6 @@
 # Care · App do cliente (protótipo)
 
-As 24 telas do app do cliente Care (Figma v2), em código e navegáveis. Cada tela tem endereço próprio, por exemplo `boas-vindas/`, `fatura-vencida/`, `boleto/`.
+As 30 telas do app do cliente Care (24 do Figma v2 + 6 da Rede credenciada), em código e navegáveis. Cada tela tem endereço próprio, por exemplo `boas-vindas/`, `fatura-vencida/`, `boleto/`.
 No computador: lista de telas, iPhone 17 e painel da tela. No celular: o app em tela cheia; o botão ☰ abre a lista de telas.
 Dados fictícios. Pagamento só por cartão de crédito ou boleto (as telas de Pix do Figma viraram cartão).
 
